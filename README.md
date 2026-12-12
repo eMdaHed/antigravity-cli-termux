@@ -157,8 +157,13 @@ bash tests/run-tests.sh
 Testy běží v simulovaném Termux prostředí (falešné `HOME`/`PREFIX`,
 mockované `pkg`, `curl` a `proot-distro`) a ověřují nativní instalaci,
 aktualizaci s rollbackem, PRoot fallback, zálohu cizího `agy`,
-dry-run a odinstalaci. Skutečné zařízení nenahradí — po instalaci
-na telefonu vždy ověřte `agy --version` a `agy-termux doctor`.
+dry-run a odinstalaci.
+
+Ověřeno i na reálném zařízení (aarch64, 2026-12-12): instalace jedním
+příkazem z GitHubu prošla v nativním režimu bez PRoot fallbacku,
+`agy-termux doctor` hlásil vše OK, přihlášení přes prohlížeč proběhlo
+a `agy` odpovídá. Po vlastní instalaci přesto vždy ověřte
+`agy --version` a `agy-termux doctor`.
 
 ## Licence
 
